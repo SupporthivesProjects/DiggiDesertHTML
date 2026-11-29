@@ -9,7 +9,12 @@
 .margin_topt {
     margin-top: 6px;
 }
-
+.no_border_desktopt {
+    border-top: none;
+}
+.sv-do .head p {
+    min-width: 300px;
+}
 
 @media only screen and (max-width: 700px) {
     .mobile_nonet {
@@ -48,6 +53,12 @@
     .sv-strands,
     .sv-cards {
         overflow-y: clip;
+    }
+    .sv-term button,.seg-ind {
+        max-width: 58px;
+    }
+    .sv-term {
+        justify-content: space-between;
     }
 }
 
