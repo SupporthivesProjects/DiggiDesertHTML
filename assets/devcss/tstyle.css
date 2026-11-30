@@ -28,6 +28,9 @@
     .tirthak_sectiont {
         padding: 0px;
     }
+    .tirthak_sectiont_bottom {
+        padding-bottom: 40px;
+    }
 
     .same_btn_paddt {
         padding: 16px 28px;
