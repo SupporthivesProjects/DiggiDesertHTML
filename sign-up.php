@@ -49,7 +49,7 @@
           <span class="msg">The passwords do not match.</span>
         </div>
       </div>
-      <label class="check">
+      <label class="check check1">
         <input type="checkbox" required>
         <span class="box">
           <svg viewBox="0 0 12 10" fill="none" aria-hidden="true">

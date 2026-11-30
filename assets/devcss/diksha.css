@@ -1,3 +1,18 @@
+.check1{
+  align-items: center;
+}
+
+.check1 .box{
+  display: flex;
+width: 20px;
+height: 20px;
+justify-content: center;
+align-items: center;
+flex-shrink: 0;
+border-radius: 4px;
+border: 1.5px solid var(--brand-mute, #5C6B6B);
+}
+
 .signup-check a {
   text-decoration: none;
 }
