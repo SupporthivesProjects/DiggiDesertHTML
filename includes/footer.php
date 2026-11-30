@@ -23,6 +23,38 @@
                 </div>
             </footer>
         </div>
+        <div id="pl" aria-hidden="true" class="" style="display: none;">
+            <div class="ob">
+                <div class="wm">
+                <svg viewBox="0 0 34 34" aria-hidden="true">
+                    <defs>
+                    <clipPath id="plclip">
+                        <rect x="0" y="0" width="34" height="20"></rect>
+                    </clipPath>
+                    </defs>
+                    <circle cx="17" cy="17" r="16.23" fill="none" stroke="currentColor" stroke-width="1.545" transform="rotate(-90 17 17)"></circle>
+                    <g clip-path="url(#plclip)">
+                    <path d="M10.5 20a6.5 6.5 0 0 1 13 0z" fill="currentColor"></path>
+                    </g>
+                    <path d="M2.5 20H31.5" fill="none" stroke="currentColor" stroke-width="1.545" stroke-linecap="round"></path>
+                </svg>DIGGIDESERT
+                </div>
+                <div class="tr" style="--p: 1;">
+                <div class="st l">
+                    <span class="lbl">They find you</span>
+                    <span class="sat">Discovery</span>
+                </div>
+                <div class="st r on">
+                    <span class="lbl">They pick you</span>
+                    <span class="sat">Decision</span>
+                </div>
+                <i class="ln"></i>
+                <i class="pg"></i>
+                <i class="dt"></i>
+                <span class="pc">100%</span>
+                </div>
+            </div>
+        </div>
         
         <script src="uiframe/js/jquery.min.js"></script>
         <script src="uiframe/js/bootstrap.bundle.min.js"></script>
